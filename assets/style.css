@@ -91,7 +91,7 @@ body {
   -webkit-font-smoothing: antialiased;
   transition: background-color .3s, color .3s;
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; text-decoration-color: color-mix(in srgb, var(--gold) 60%, transparent); text-underline-offset: .2em; }
 a:hover { color: var(--gold); }
 :focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 4px; }
