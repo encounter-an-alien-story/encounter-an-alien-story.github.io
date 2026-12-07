@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mehmettheconqueror.github.io/encounter-an-alien-story/sitemap.xml
